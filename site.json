@@ -1,0 +1,12 @@
+{
+  "title": "AgendaFácil",
+  "language": "pt-BR",
+  "description": "Agenda digital para aulas particulares de inglês: alunos, horários e lembretes antes de cada aula.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

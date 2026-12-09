@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 import fs from 'node:fs'
 import path from 'node:path'
 
-import siteConfiguration from './.figma/make/site.json'
+// Fica na raiz (e não em .figma/) porque o upload do GitHub pelo navegador ignora pastas com ponto.
+import siteConfiguration from './site.json'
 
 
 // Vite config — https://vitejs.dev/config/
